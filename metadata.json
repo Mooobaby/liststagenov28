@@ -1,0 +1,7 @@
+{
+  "name": "nov20liststage341pm",
+  "description": "AI-powered virtual staging and decluttering for real estate listings. Upload a photo of a furnished room and see it empty instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
